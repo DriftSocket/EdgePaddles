@@ -1,7 +1,7 @@
-![Edge Paddles — one paddle, both stick clicks. The highlighted right rear paddle maps to L3 and R3.](cover.png)
+![Edge Paddles — one paddle, both stick clicks. The highlighted right rear paddle maps to L3 and R3.](docs/images/cover.png)
 
 <p align="center">
-  <a href="https://github.com/Alsaibaih/EdgePaddles/releases/download/v0.1.0/EdgePaddles-Windows-x64.zip"><strong>↓ Download for Windows x64</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/alsaibaih/EdgePaddles/releases/download/v0.1.0/EdgePaddles-Windows-x64.zip"><strong>↓ Download for Windows x64</strong></a> &nbsp; · &nbsp;
   <a href="#first-run">Setup</a> &nbsp; · &nbsp;
   <a href="#one-controller-check">Double inputs</a> &nbsp; · &nbsp;
   <a href="#troubleshooting">Troubleshooting</a>
@@ -13,7 +13,7 @@
 
 The idea came from a single awkward moment in **EA Sports FC 27**. You want to trigger Player Lock while moving, so you have to push both analog sticks down without nudging either one off course. With the default mapping, your thumbs keep steering and your right middle finger handles both clicks.
 
-![Simulated press and release. The right paddle lights up as L3 and R3 go down together, then both return to rest.](paddle.gif)
+![Simulated press and release. The right paddle lights up as L3 and R3 go down together, then both return to rest.](docs/images/paddle.gif)
 
 > [!IMPORTANT]
 > **Experimental preview · v0.1.0**  
@@ -21,7 +21,7 @@ The idea came from a single awkward moment in **EA Sports FC 27**. You want to t
 
 ## A tour of the mapper
 
-![Edge Paddles in preview mode with an example left paddle assigned to Cross and L1 and the right paddle assigned to L3 and R3.](mapper.png)
+![Edge Paddles in preview mode with an example left paddle assigned to Cross and L1 and the right paddle assigned to L3 and R3.](docs/images/mapper.png)
 
 *The screenshot shows an example left-hand combination. On a fresh install the left paddle is empty.*
 
@@ -40,7 +40,7 @@ The app saves each change in `paddles.txt` next to the executable. You can copy 
 
 Imagine holding the left stick click, then squeezing the right paddle. The virtual controller now sees both L3 and R3. Release the paddle and only R3 comes up. L3 stays down until you release the physical stick.
 
-![Simulated overlapping input. Holding L3, adding the paddle, and releasing it leaves L3 down until the stick is released.](overlap.gif)
+![Simulated overlapping input. Holding L3, adding the paddle, and releasing it leaves L3 down until the stick is released.](docs/images/overlap.gif)
 
 The same rule applies if both paddles share a button. Each report combines the physical controls with the currently held paddle assignments. There are no recorded sequences, timers between presses, or automatic repeats.
 
@@ -54,7 +54,7 @@ The same rule applies if both paddles share a button. Each report combines the p
 | Play through the EA app without Steam Input | The above, plus ViGEmBus and HidHide |
 | Export an optional Steam layout | Steam with its PS5 gamepad template installed. Steam handles activation separately. |
 
-Download the **[Windows ZIP](https://github.com/Alsaibaih/EdgePaddles/releases/download/v0.1.0/EdgePaddles-Windows-x64.zip)** and extract it to a writable folder. The executable is unsigned. If Windows asks for .NET, install the **[.NET 8 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)**.
+Download the **[Windows ZIP](https://github.com/alsaibaih/EdgePaddles/releases/download/v0.1.0/EdgePaddles-Windows-x64.zip)** and extract it to a writable folder. The executable is unsigned. If Windows asks for .NET, install the **[.NET 8 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)**.
 
 ### 2. Get the drivers for direct output
 
@@ -125,9 +125,9 @@ The simulated tests cover USB and Bluetooth report parsing, overlapping inputs, 
 
 ### Build or report a problem
 
-- **Build** with the [Windows build instructions](BUILD.txt). The project uses C#, WPF and .NET 8.
-- **Report a bug** in [Issues](https://github.com/Alsaibaih/EdgePaddles/issues). Include USB or Bluetooth, the exact status message, how many pads appear in `joy.cpl`, and whether both stick indicators light up. Please leave serial numbers and personal paths out of screenshots.
-- **Dependencies** include HidSharp, Nefarius.ViGEm.Client and Nefarius.Drivers.HidHide. See [third-party notices](Third-party-notices.txt).
+- **Build** with the [Windows build instructions](docs/BUILD.md). The project uses C#, WPF and .NET 8.
+- **Report a bug** in [Issues](https://github.com/alsaibaih/EdgePaddles/issues). Include USB or Bluetooth, the exact status message, how many pads appear in `joy.cpl`, and whether both stick indicators light up. Please leave serial numbers and personal paths out of screenshots.
+- **Dependencies** include HidSharp, Nefarius.ViGEm.Client and Nefarius.Drivers.HidHide. See [third-party notices](docs/Third-party-notices.txt).
 
 ---
 
