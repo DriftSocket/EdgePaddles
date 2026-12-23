@@ -1,7 +1,7 @@
 ![Edge Paddles — one paddle, both stick clicks. The highlighted right rear paddle maps to L3 and R3.](docs/images/cover.png)
 
 <p align="center">
-  <a href="https://github.com/alsaibaih/EdgePaddles/releases/download/v0.1.0/EdgePaddles-Windows-x64.zip"><strong>↓ Download for Windows x64</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/DriftSocket/EdgePaddles/releases/download/v0.1.0/EdgePaddles-Windows-x64.zip"><strong>↓ Download for Windows x64</strong></a> &nbsp; · &nbsp;
   <a href="#first-run">Setup</a> &nbsp; · &nbsp;
   <a href="#one-controller-check">Double inputs</a> &nbsp; · &nbsp;
   <a href="#troubleshooting">Troubleshooting</a>
@@ -54,7 +54,7 @@ The same rule applies if both paddles share a button. Each report combines the p
 | Play through the EA app without Steam Input | The above, plus ViGEmBus and HidHide |
 | Export an optional Steam layout | Steam with its PS5 gamepad template installed. Steam handles activation separately. |
 
-Download the **[Windows ZIP](https://github.com/alsaibaih/EdgePaddles/releases/download/v0.1.0/EdgePaddles-Windows-x64.zip)** and extract it to a writable folder. The executable is unsigned. If Windows asks for .NET, install the **[.NET 8 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)**.
+Download the **[Windows ZIP](https://github.com/DriftSocket/EdgePaddles/releases/download/v0.1.0/EdgePaddles-Windows-x64.zip)** and extract it to a writable folder. The executable is unsigned. If Windows asks for .NET, install the **[.NET 8 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)**.
 
 ### 2. Get the drivers for direct output
 
@@ -126,9 +126,9 @@ The simulated tests cover USB and Bluetooth report parsing, overlapping inputs, 
 ### Build or report a problem
 
 - **Build** with the [Windows build instructions](docs/BUILD.md). The project uses C#, WPF and .NET 8.
-- **Report a bug** in [Issues](https://github.com/alsaibaih/EdgePaddles/issues). Include USB or Bluetooth, the exact status message, how many pads appear in `joy.cpl`, and whether both stick indicators light up. Please leave serial numbers and personal paths out of screenshots.
+- **Report a bug** in [Issues](https://github.com/DriftSocket/EdgePaddles/issues). Include USB or Bluetooth, the exact status message, how many pads appear in `joy.cpl`, and whether both stick indicators light up. Please leave serial numbers and personal paths out of screenshots.
 - **Dependencies** include HidSharp, Nefarius.ViGEm.Client and Nefarius.Drivers.HidHide. See [third-party notices](docs/Third-party-notices.txt).
 
 ---
 
-Made by [@Alsaibaih](https://github.com/Alsaibaih). An independent project for DualSense Edge owners. No affiliation with Sony, EA or the driver authors.
+An independent project for DualSense Edge owners. No affiliation with Sony, EA or the driver authors.
