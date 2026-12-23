@@ -1,0 +1,12 @@
+Building Edge Paddles
+
+Use Windows x64 with the .NET 8 or 9 SDK. Open PowerShell in the repository root.
+The first build needs access to NuGet unless dependencies are cached.
+
+dotnet publish EdgePaddles.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o ..\Build
+
+The executable is written to ..\Build\EdgePaddles.exe.
+The optional portabletest.ps1 script runs simulated tests and publishes a release.
+Run it from the repository root. Its Steam export test requires Steam's local PS5 template.
+Use the official driver release links in README.md for direct output.
+

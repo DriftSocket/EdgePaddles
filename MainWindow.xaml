@@ -1,0 +1,58 @@
+<Window x:Class="EdgePaddles.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Edge Paddles" Background="#10131B" Foreground="#F6F7FF" FontFamily="Segoe UI" FontSize="14" Width="804" Height="742" MinWidth="660" MinHeight="450" WindowStartupLocation="CenterScreen">
+ <Window.Resources>
+  <Style TargetType="ToggleButton">
+   <Setter Property="Margin" Value="3"/><Setter Property="Height" Value="35"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Foreground" Value="#DBE1F1"/><Setter Property="FontWeight" Value="SemiBold"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ToggleButton">
+    <Border x:Name="Box" Background="#282F40" CornerRadius="7"><ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Box" Property="Background" Value="#414C64"/></Trigger>
+     <Trigger Property="IsChecked" Value="True"><Setter TargetName="Box" Property="Background" Value="#76E6CC"/><Setter Property="Foreground" Value="#0D2A2C"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="card" TargetType="Border"><Setter Property="CornerRadius" Value="14"/><Setter Property="Background" Value="#1A1F2D"/><Setter Property="Padding" Value="16"/></Style>
+ </Window.Resources>
+ <ScrollViewer Background="#10131B" VerticalScrollBarVisibility="Auto">
+ <StackPanel Margin="26,21">
+  <DockPanel>
+   <StackPanel DockPanel.Dock="Right" VerticalAlignment="Center">
+    <TextBlock Name="SourceText" HorizontalAlignment="Right" Foreground="#C1CBE0"/>
+    <TextBlock Name="OutputText" HorizontalAlignment="Right" Margin="0,3,0,0"/>
+   </StackPanel>
+   <StackPanel><TextBlock Text="DUALSENSE  /  EDGE" FontSize="12" FontWeight="Bold" Foreground="#76E6CC"/>
+    <TextBlock Text="Paddle mapper" FontSize="30" FontWeight="SemiBold"/></StackPanel>
+  </DockPanel>
+  <Border Style="{StaticResource card}" Margin="0,18,0,20">
+   <StackPanel><TextBlock Text="LIVE INPUT" FontSize="12" Foreground="#AAB7D3" FontWeight="Bold"/>
+    <TextBlock Name="Live" TextWrapping="Wrap" FontSize="19" FontWeight="SemiBold" Margin="0,5,0,0"/></StackPanel>
+  </Border>
+  <TextBlock Text="Choose a combination for each paddle. Green buttons are held together." TextWrapping="Wrap" Foreground="#C6CEE1" Margin="0,0,0,13"/>
+  <UniformGrid Columns="2">
+   <Border Style="{StaticResource card}" Margin="0,0,7,0">
+    <StackPanel><DockPanel Margin="3,0,3,12"><Button DockPanel.Dock="Right" Content="Clear" Click="ClearLeft" Foreground="#ADBEE3" Background="Transparent" BorderThickness="0" Cursor="Hand" Padding="6,3"/>
+     <TextBlock Name="LeftTitle" Text="Left paddle" FontSize="19" FontWeight="SemiBold"/></DockPanel>
+     <UniformGrid Columns="3" Name="LeftKeys"/>
+     <TextBlock Name="LeftSummary" TextWrapping="Wrap" Margin="4,11,4,2" Foreground="#76E6CC"/>
+    </StackPanel>
+   </Border>
+   <Border Style="{StaticResource card}" Margin="7,0,0,0">
+    <StackPanel><DockPanel Margin="3,0,3,12"><Button DockPanel.Dock="Right" Content="Clear" Click="ClearRight" Foreground="#ADBEE3" Background="Transparent" BorderThickness="0" Cursor="Hand" Padding="6,3"/>
+     <TextBlock Name="RightTitle" Text="Right paddle" FontSize="19" FontWeight="SemiBold"/></DockPanel>
+     <UniformGrid Columns="3" Name="RightKeys"/>
+     <TextBlock Name="RightSummary" TextWrapping="Wrap" Margin="4,11,4,2" Foreground="#76E6CC"/>
+    </StackPanel>
+   </Border>
+  </UniformGrid>
+  <DockPanel Margin="0,14,0,0">
+   <Button DockPanel.Dock="Right" Content="Export Steam layout" Click="Export" Padding="14,7" Background="#76E6CC" Foreground="#102027" FontWeight="SemiBold" BorderThickness="0" Cursor="Hand"/>
+   <Button DockPanel.Dock="Right" Content="Setup guide" Click="Guide" Padding="12,7" Margin="0,0,10,0" Background="#30394F" Foreground="White" BorderThickness="0" Cursor="Hand"/>
+   <CheckBox Name="VirtualPad" ToolTip="Temporarily hide the physical Edge from other apps and send input through a virtual DualShock 4." Content="ViGEmBus + HidHide" VerticalAlignment="Center" Foreground="White" VerticalContentAlignment="Center" Click="Mode"/>
+  </DockPanel>
+  <TextBlock Name="Note" Margin="2,14,0,0" TextWrapping="Wrap" Foreground="#AAB7D3" FontSize="13"/>
+ </StackPanel></ScrollViewer>
+</Window>
+
+
+
